@@ -1,0 +1,54 @@
+/* Data / Code Blocks */
+.code-block,
+.json-container {
+    background: #fff;
+    border: 3px solid var(--border-strong);
+    border-radius: 12px;
+    padding: 1.5rem;
+    font-family: var(--font-mono);
+    font-size: 1rem;
+    color: var(--text-primary);
+    position: relative;
+    overflow-x: auto;
+    box-shadow: inset 2px 2px 0px rgba(0,0,0,0.05);
+}
+
+pre {
+    margin: 0;
+    font-weight: 500;
+}
+
+/* Response Section */
+.response-card {
+    border-color: var(--border-strong);
+    box-shadow: var(--shadow-sm);
+    background: var(--secondary);
+}
+
+.response-card .terminal-panel {
+    background: #fff;
+}
+
+.response-title {
+    color: var(--text-primary);
+}
+
+.json-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    border-bottom: 3px dashed var(--border-strong);
+    padding-bottom: 0.5rem;
+}
+
+.json-header-left {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--text-primary);
+    font-weight: bold;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
