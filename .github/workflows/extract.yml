@@ -1,10 +1,4 @@
-
-name: Extract ZIP
-
-"on":
-  push:
-    paths:
-      - 'files.zip'
+on: [push]
 
 permissions:
   contents: write
